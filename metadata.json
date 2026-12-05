@@ -1,0 +1,6 @@
+{
+  "name": "GeoWatershed AI",
+  "description": "Geospatial Visualization and Analysis for Sustainable Watershed Development — satellite imagery analysis, interactive GIS mapping, hydrology, land use classification, and AI conservation planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
